@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Ears.Api/Ears.Api.csproj" />
+    <Project Path="src/Ears.Application/Ears.Application.csproj" />
+    <Project Path="src/Ears.Domain/Ears.Domain.csproj" />
+    <Project Path="src/Ears.ExtractionPoc/Ears.ExtractionPoc.csproj" />
+    <Project Path="src/Ears.Infrastructure/Ears.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Ears.IntegrationTests/Ears.IntegrationTests.csproj" />
+    <Project Path="tests/Ears.UnitTests/Ears.UnitTests.csproj" />
+  </Folder>
+</Solution>

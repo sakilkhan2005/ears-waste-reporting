@@ -1,0 +1,97 @@
+# Deploy one environment: infrastructure (Bicep) -> database migrations -> app -> smoke test.
+# Run manually: Actions > deploy > Run workflow, pick dev / uat / prod.
+#
+# One-time setup (see docs/deployment.md):
+#  - an Entra app registration "EARS GitHub deploy" with a federated credential for this repository and
+#    the GitHub environment (no client secret), Contributor + User Access Administrator on the resource group,
+#    and membership of the "EARS SQL Admins" group;
+#  - GitHub environment secrets AZURE_CLIENT_ID, AZURE_TENANT_ID, AZURE_SUBSCRIPTION_ID and variable RESOURCE_GROUP.
+name: deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Environment
+        type: choice
+        options: [ dev, uat, prod ]
+        default: dev
+
+permissions:
+  id-token: write   # OpenID Connect sign-in to Azure, no stored passwords
+  contents: read
+
+concurrency:
+  group: deploy-${{ inputs.environment }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}   # protect uat/prod with required reviewers in GitHub
+    env:
+      DOTNET_NOLOGO: true
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build screens
+        working-directory: web
+        run: npm ci && npm run build
+
+      - name: Test
+        run: dotnet test -c Release
+
+      - name: Publish app
+        run: dotnet publish src/Ears.Api -c Release -o publish
+
+      - name: Build migrations bundle
+        run: |
+          dotnet tool restore
+          dotnet ef migrations bundle --project src/Ears.Infrastructure --startup-project src/Ears.Infrastructure \
+            --configuration Release --self-contained -r linux-x64 -o efbundle --force
+
+      - uses: azure/login@v3
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Infrastructure (Bicep)
+        id: infra
+        run: |
+          out=$(az deployment group create -g "${{ vars.RESOURCE_GROUP }}" -f deploy/main.bicep \
+                 -p "deploy/${{ inputs.environment }}.bicepparam" --query properties.outputs -o json)
+          echo "webAppName=$(echo "$out" | jq -r .webAppName.value)" >> "$GITHUB_OUTPUT"
+          echo "webAppUrl=$(echo "$out" | jq -r .webAppUrl.value)" >> "$GITHUB_OUTPUT"
+          echo "sqlServer=$(echo "$out" | jq -r .sqlServerFqdn.value)" >> "$GITHUB_OUTPUT"
+          echo "sqlDatabase=$(echo "$out" | jq -r .sqlDatabaseName.value)" >> "$GITHUB_OUTPUT"
+
+      - name: Database migrations (as the pipeline identity, a member of EARS SQL Admins)
+        run: |
+          ./efbundle --connection "Server=tcp:${{ steps.infra.outputs.sqlServer }},1433;Database=${{ steps.infra.outputs.sqlDatabase }};Authentication=Active Directory Default;Encrypt=True;"
+
+      - name: Deploy app
+        uses: azure/webapps-deploy@v3
+        with:
+          app-name: ${{ steps.infra.outputs.webAppName }}
+          package: publish
+
+      - name: Smoke test
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsS "${{ steps.infra.outputs.webAppUrl }}/health/ready"; then echo; break; fi
+            sleep 10
+          done
+          curl -fsS "${{ steps.infra.outputs.webAppUrl }}/health/ready"
+          test "$(curl -s -o /dev/null -w '%{http_code}' "${{ steps.infra.outputs.webAppUrl }}/api/me")" = "401"
+          curl -fsS "${{ steps.infra.outputs.webAppUrl }}/api/auth-config" | jq -e '.mode == "EntraId"'

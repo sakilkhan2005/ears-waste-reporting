@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+poc-results/
+src/Ears.ExtractionPoc/appsettings.Development.json
+appsettings.Local.json
+data/
+src/Ears.Api/wwwroot/
+node_modules/
+web/e2e/screenshots/

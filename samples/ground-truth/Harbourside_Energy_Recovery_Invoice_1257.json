@@ -1,0 +1,27 @@
+{
+  "file": "Harbourside_Energy_Recovery_Invoice_1257.pdf",
+  "vendorName": "Harbourside Energy Recovery",
+  "vendorAbn": "55666777805",
+  "billToName": "Northwind Shredding Pty Ltd",
+  "billToAbn": "77888999007",
+  "accountNumber": null,
+  "expectedCompany": "NORTHWIND",
+  "invoiceNumber": "1257",
+  "invoiceDate": "2026-09-10",
+  "dueDate": "2026-10-11",
+  "poNumber": "NW-8089",
+  "subtotalExGst": 1381.38,
+  "gst": 138.14,
+  "totalIncGst": 1519.52,
+  "pageCount": 1,
+  "lines": [
+    {
+      "serviceDate": null,
+      "description": "August 2026  Waste Disposal - 8.25 tonnes at $167.44 per tonne",
+      "quantity": 8.25,
+      "uom": "t",
+      "weightKg": null,
+      "amountExGst": 1381.38
+    }
+  ]
+}

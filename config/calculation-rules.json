@@ -1,0 +1,34 @@
+{
+  "version": "2026-12-16.1",
+  "status": "DRAFT - bin weights and waste streams are placeholders until approved by the Business",
+  "approvedBy": null,
+  "effectiveFrom": "2025-01-01",
+  "reportingUnit": "kg",
+
+  "binWeights": [
+    { "binSize": "240L",  "kgPerBin": 24,   "note": "example bin weight" },
+    { "binSize": "660L",  "kgPerBin": 66,   "note": "example bin weight" },
+    { "binSize": "1100L", "kgPerBin": 110,  "aliases": [ "1100G" ], "note": "example bin weight; BPR writes 1100G" },
+    { "binSize": "30M",   "kgPerBin": 3000, "aliases": [ "30M3" ], "note": "example bin weight (30 m3 hook-lift bin)" },
+    { "binSize": "BAG",   "kgPerBin": 5,    "note": "PLACEHOLDER - BPR plastic bag, confirm with BPR" }
+  ],
+
+  "wasteStreams": [
+    { "id": "CYTOTOXIC",     "name": "Cytotoxic waste",            "treatment": "Incineration",       "match": [ "cytotoxic" ] },
+    { "id": "PHARMA",        "name": "Pharmaceutical waste",       "treatment": "Incineration",       "match": [ "pharmaceutical", "drugs and medicines" ] },
+    { "id": "ANATOMICAL",    "name": "Anatomical waste",           "treatment": "Incineration",       "match": [ "anatomical", "anaomical" ] },
+    { "id": "CLINICAL",      "name": "Clinical waste",             "treatment": "Thermal treatment",  "match": [ "clinical" ] },
+    { "id": "CARDBOARD",     "name": "Paper and cardboard",        "treatment": "Recycling",          "match": [ "cardboard", "paper" ] },
+    { "id": "PLASTIC",       "name": "Plastic",                    "treatment": "Recycling",          "match": [ "plastic" ] },
+    { "id": "BATTERIES",     "name": "Batteries and vapes",        "treatment": "Recycling",          "match": [ "vape", "battery", "batteries" ] },
+    { "id": "EWASTE",        "name": "E-waste",                    "treatment": "Recycling",          "match": [ "e-waste", "laptop", "tablet" ] },
+    { "id": "GENERAL_EFW",   "name": "General waste",              "treatment": "Energy recovery",    "match": [ "waste disposal" ], "vendors": [ "Harbourside Energy Recovery" ] },
+    { "id": "GENERAL",       "name": "General waste",              "treatment": "Landfill",           "match": [ "general waste" ] },
+    { "id": "GENERAL",       "name": "General waste",              "treatment": "Landfill",           "match": [ "30m bin" ], "vendors": [ "Northgate Waste Pty Ltd" ], "note": "PLACEHOLDER - confirm what Northwind sends in the Northgate 30m3 bin" }
+  ],
+
+  "excludedLines": [
+    { "rule": "EX001", "name": "Associated landfill levy",  "match": [ "landfill levy", "waste levy" ] },
+    { "rule": "EX002", "name": "Non-activity charge",       "lineTypes": [ "Charge", "Note", "Subtotal" ] }
+  ]
+}

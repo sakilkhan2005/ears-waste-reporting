@@ -1,0 +1,63 @@
+# Try the EARS API from Visual Studio / VS Code (REST Client) / Rider.
+# Start it first:  dotnet run --project src/Ears.Api   (Development: SQLite, local files, dev sign-in)
+@api = http://localhost:5102
+
+### Who am I (dev sign-in: all companies, upload + review)
+GET {{api}}/api/me
+
+### Upload two test invoices
+POST {{api}}/api/documents
+Content-Type: multipart/form-data; boundary=b
+
+--b
+Content-Disposition: form-data; name="files"; filename="Voltcycle_Invoice_121227.pdf"
+Content-Type: application/pdf
+
+< ../../samples/invoices/Voltcycle_Invoice_121227.pdf
+--b
+Content-Disposition: form-data; name="files"; filename="Riverbend_Waste_Invoice_670004.pdf"
+Content-Type: application/pdf
+
+< ../../samples/invoices/Riverbend_Waste_Invoice_670004.pdf
+--b--
+
+### Uploaded files and their extraction status
+GET {{api}}/api/documents
+
+### All invoices
+GET {{api}}/api/invoices
+
+### Review queue
+GET {{api}}/api/review-queue
+
+### As a CONTOSO-only user
+GET {{api}}/api/invoices
+X-Dev-User: contoso.user@local
+X-Dev-Roles: Company.CONTOSO,Invoice.Upload
+
+### Assign a company (replace the id from the review queue)
+POST {{api}}/api/invoices/00000000-0000-0000-0000-000000000000/assign-company
+Content-Type: application/json
+
+{ "companyCode": "CONTOSO", "note": "Confirmed with site manager" }
+
+### Approve
+POST {{api}}/api/invoices/00000000-0000-0000-0000-000000000000/approve
+Content-Type: application/json
+
+{ "note": null }
+
+### kg per line for one invoice (step 5)
+GET {{api}}/api/invoices/00000000-0000-0000-0000-000000000000/activities
+
+### Recalculate with the current rules file
+POST {{api}}/api/invoices/00000000-0000-0000-0000-000000000000/recalculate
+
+### Waste report in kg, by company, month, waste stream and treatment
+GET {{api}}/api/reports/waste?from=2025-01&to=2025-12
+
+### Same report as CSV
+GET {{api}}/api/reports/waste?format=csv
+
+### The calculation rules in use
+GET {{api}}/api/calculation-rules

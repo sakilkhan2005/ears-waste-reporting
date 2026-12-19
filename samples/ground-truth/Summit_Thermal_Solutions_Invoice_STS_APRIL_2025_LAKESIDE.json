@@ -1,0 +1,43 @@
+{
+  "file": "Summit_Thermal_Solutions_Invoice_STS_APRIL_2025_LAKESIDE.pdf",
+  "vendorName": "Summit Thermal Solutions Pty Ltd",
+  "vendorAbn": "66777888906",
+  "billToName": "Contoso Health Solutions",
+  "billToAbn": null,
+  "accountNumber": null,
+  "expectedCompany": "CONTOSO",
+  "invoiceNumber": "STS_APRIL 2025_LAKESIDE",
+  "invoiceDate": "2025-04-30",
+  "dueDate": "2025-05-30",
+  "poNumber": "CH-1698",
+  "subtotalExGst": 5985.6,
+  "gst": 598.57,
+  "totalIncGst": 6584.17,
+  "pageCount": 1,
+  "lines": [
+    {
+      "serviceDate": null,
+      "description": "Waste Pharmaceuticals - IIIIcit - Drugs and Medicines",
+      "quantity": 0.453,
+      "uom": "t",
+      "weightKg": 453,
+      "amountExGst": 973.95
+    },
+    {
+      "serviceDate": null,
+      "description": "Cytotoxic",
+      "quantity": 1.612,
+      "uom": "t",
+      "weightKg": 1612,
+      "amountExGst": 3465.8
+    },
+    {
+      "serviceDate": null,
+      "description": "Anaomical",
+      "quantity": 0.719,
+      "uom": "t",
+      "weightKg": 719,
+      "amountExGst": 1545.85
+    }
+  ]
+}

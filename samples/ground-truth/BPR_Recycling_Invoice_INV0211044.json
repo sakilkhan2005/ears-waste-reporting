@@ -1,0 +1,99 @@
+{
+  "file": "BPR_Recycling_Invoice_INV0211044.pdf",
+  "vendorName": "Bayside Paper Recovery Pty Ltd",
+  "vendorAbn": "11222333401",
+  "billToName": "CONTOSO HEALTHCARE SOLUTIONS",
+  "billToAbn": null,
+  "accountNumber": "CONTOSOHLTH",
+  "expectedCompany": "CONTOSO",
+  "invoiceNumber": "INV0211044",
+  "invoiceDate": "2026-08-31",
+  "dueDate": null,
+  "poNumber": "CH-2855",
+  "subtotalExGst": 169.56,
+  "gst": 16.96,
+  "totalIncGst": 186.52,
+  "pageCount": 1,
+  "lines": [
+    {
+      "serviceDate": "2026-08-04",
+      "description": "4/08/2026 - Fuel Levy 8 %",
+      "quantity": null,
+      "uom": null,
+      "weightKg": null,
+      "amountExGst": 3.6
+    },
+    {
+      "serviceDate": "2026-08-04",
+      "description": "4/08/2026 - 3 x BAG - Plastic",
+      "quantity": 3,
+      "uom": "BAG",
+      "weightKg": null,
+      "amountExGst": 45.0
+    },
+    {
+      "serviceDate": "2026-08-07",
+      "description": "7/08/2026 - Fuel Levy 8 %",
+      "quantity": null,
+      "uom": null,
+      "weightKg": null,
+      "amountExGst": 2.24
+    },
+    {
+      "serviceDate": "2026-08-07",
+      "description": "7/08/2026 - 2 x 1100G - Old Corrugated Cardboard",
+      "quantity": 2,
+      "uom": "1100G",
+      "weightKg": null,
+      "amountExGst": 28.0
+    },
+    {
+      "serviceDate": "2026-08-14",
+      "description": "14/08/2026 - Fuel Levy 8 %",
+      "quantity": null,
+      "uom": null,
+      "weightKg": null,
+      "amountExGst": 2.24
+    },
+    {
+      "serviceDate": "2026-08-14",
+      "description": "14/08/2026 - 2 x 1100G - Old Corrugated Cardboard",
+      "quantity": 2,
+      "uom": "1100G",
+      "weightKg": null,
+      "amountExGst": 28.0
+    },
+    {
+      "serviceDate": "2026-08-21",
+      "description": "21/08/2026 - Fuel Levy 8 %",
+      "quantity": null,
+      "uom": null,
+      "weightKg": null,
+      "amountExGst": 2.24
+    },
+    {
+      "serviceDate": "2026-08-21",
+      "description": "21/08/2026 - 2 x 1100G - Old Corrugated Cardboard",
+      "quantity": 2,
+      "uom": "1100G",
+      "weightKg": null,
+      "amountExGst": 28.0
+    },
+    {
+      "serviceDate": "2026-08-28",
+      "description": "28/08/2026 - Fuel Levy 8 %",
+      "quantity": null,
+      "uom": null,
+      "weightKg": null,
+      "amountExGst": 2.24
+    },
+    {
+      "serviceDate": "2026-08-28",
+      "description": "28/08/2026 - 1 x 1100G - Old Corrugated Cardboard",
+      "quantity": 1,
+      "uom": "1100G",
+      "weightKg": null,
+      "amountExGst": 28.0
+    }
+  ]
+}

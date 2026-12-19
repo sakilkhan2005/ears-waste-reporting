@@ -1,0 +1,13 @@
+{
+  "companies": [
+    { "code": "NORTHWIND", "legalName": "Northwind Shredding Pty Ltd", "abn": "77 888 999 007", "aliases": [ "NORTHWIND", "NORTHWIND SHREDDING" ] },
+    { "code": "CONTOSO", "legalName": "Contoso Health Pty Ltd", "abn": null, "aliases": [ "CONTOSO", "CONTOSO HEALTH" ] },
+    { "code": "FABRIKAM", "legalName": "Fabrikam Industrial Pty Ltd", "abn": null, "aliases": [ "FABRIKAM", "FABRIKAM INDUSTRIAL" ] }
+  ],
+  "vendorAccounts": [
+    { "vendorName": "Voltcycle", "accountNumber": "NWSHPT01", "companyCode": "NORTHWIND" },
+    { "vendorName": "Northgate Medical", "accountNumber": "C-051873", "companyCode": "CONTOSO" },
+    { "vendorName": "Northgate", "accountNumber": "80412265", "companyCode": "NORTHWIND" },
+    { "vendorName": "Bayside Paper Recovery", "accountNumber": "CONTOSOHLTH", "companyCode": "CONTOSO" }
+  ]
+}

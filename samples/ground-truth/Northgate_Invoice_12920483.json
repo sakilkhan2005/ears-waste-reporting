@@ -1,0 +1,219 @@
+{
+  "file": "Northgate_Invoice_12920483.pdf",
+  "vendorName": "Northgate Waste Pty Ltd",
+  "vendorAbn": "33444555603",
+  "billToName": "Northwind Shredding Pty Ltd",
+  "billToAbn": null,
+  "accountNumber": "80412265",
+  "expectedCompany": "NORTHWIND",
+  "invoiceNumber": "12920483",
+  "invoiceDate": "2026-05-31",
+  "dueDate": "2026-06-14",
+  "poNumber": null,
+  "subtotalExGst": 15199.5,
+  "gst": 1519.95,
+  "totalIncGst": 16719.45,
+  "pageCount": 3,
+  "lines": [
+    {
+      "serviceDate": "2026-05-01",
+      "description": "3.00 x Clear 30M Bin (HL)",
+      "quantity": 3,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 750
+    },
+    {
+      "serviceDate": "2026-05-01",
+      "description": "1.00 x Deliver 30M Bin (HL)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 0
+    },
+    {
+      "serviceDate": "2026-05-05",
+      "description": "3.00 x Clear 30M Bin (HL)",
+      "quantity": 3,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 750
+    },
+    {
+      "serviceDate": "2026-05-06",
+      "description": "7.00 x Clear 30M Bin (HL)",
+      "quantity": 7,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 1750
+    },
+    {
+      "serviceDate": "2026-05-07",
+      "description": "3.00 x Clear 30M Bin (HL)",
+      "quantity": 3,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 750
+    },
+    {
+      "serviceDate": "2026-05-08",
+      "description": "3.00 x Clear 30M Bin (HL)",
+      "quantity": 3,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 750
+    },
+    {
+      "serviceDate": "2026-05-11",
+      "description": "3.00 x Clear 30M Bin (HL)",
+      "quantity": 3,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 750
+    },
+    {
+      "serviceDate": "2026-05-12",
+      "description": "3.00 x Clear 30M Bin (HL)",
+      "quantity": 3,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 750
+    },
+    {
+      "serviceDate": "2026-05-13",
+      "description": "3.00 x Service Declined 30m Bin",
+      "quantity": 3,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 750
+    },
+    {
+      "serviceDate": "2026-05-14",
+      "description": "2.00 x Clear 30M Bin (HL)",
+      "quantity": 2,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 500
+    },
+    {
+      "serviceDate": "2026-05-14",
+      "description": "1.00 x Clear 30M Bin (HL)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 250
+    },
+    {
+      "serviceDate": "2026-05-15",
+      "description": "2.00 x Clear 30M Bin (HL)",
+      "quantity": 2,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 500
+    },
+    {
+      "serviceDate": "2026-05-15",
+      "description": "1.00 x Clear 30M Bin (HL)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 250
+    },
+    {
+      "serviceDate": "2026-05-18",
+      "description": "1.00 x Clear 30M Bin (HL)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 250
+    },
+    {
+      "serviceDate": "2026-05-18",
+      "description": "2.00 x Clear 30M Bin (HL)",
+      "quantity": 2,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 500
+    },
+    {
+      "serviceDate": "2026-05-19",
+      "description": "2.00 x Clear 30M Bin (HL)",
+      "quantity": 2,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 500
+    },
+    {
+      "serviceDate": "2026-05-19",
+      "description": "1.00 x Clear 30M Bin (HL)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 250
+    },
+    {
+      "serviceDate": "2026-05-20",
+      "description": "3.00 x Service Declined 30m Bin",
+      "quantity": 3,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 750
+    },
+    {
+      "serviceDate": "2026-05-22",
+      "description": "2.00 x Clear 30M Bin (HL)",
+      "quantity": 2,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 500
+    },
+    {
+      "serviceDate": "2026-05-22",
+      "description": "1.00 x Clear 30M Bin (HL)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 250
+    },
+    {
+      "serviceDate": "2026-05-25",
+      "description": "2.00 x Clear 30M Bin (HL)",
+      "quantity": 2,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 500
+    },
+    {
+      "serviceDate": "2026-05-25",
+      "description": "1.00 x Clear 30M Bin (HL)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 250
+    },
+    {
+      "serviceDate": "2026-05-26",
+      "description": "2.00 x Clear 30M Bin (HL)",
+      "quantity": 2,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 500
+    },
+    {
+      "serviceDate": "2026-05-26",
+      "description": "1.00 x Clear 30M Bin (HL)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 250
+    },
+    {
+      "serviceDate": "2026-05-31",
+      "description": "53.00 x Fuel Surcharge RORO",
+      "quantity": 53,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 2199.5
+    }
+  ]
+}

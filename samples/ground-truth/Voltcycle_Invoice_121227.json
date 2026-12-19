@@ -1,0 +1,55 @@
+{
+  "file": "Voltcycle_Invoice_121227.pdf",
+  "vendorName": "Voltcycle Pty Ltd",
+  "vendorAbn": "44555666704",
+  "billToName": "NORTHWIND SHREDDING PTY LTD",
+  "billToAbn": null,
+  "accountNumber": "NWSHPT01",
+  "expectedCompany": "NORTHWIND",
+  "invoiceNumber": "121227",
+  "invoiceDate": "2026-06-18",
+  "dueDate": null,
+  "poNumber": "NW-9221",
+  "subtotalExGst": 1025.96,
+  "gst": 102.6,
+  "totalIncGst": 1128.56,
+  "pageCount": 1,
+  "lines": [
+    {
+      "serviceDate": "2026-06-18",
+      "description": "TRANSPORT CHARGE (TRAY TRUCK/VAN)",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 197.0,
+      "itemCode": "1EC121320"
+    },
+    {
+      "serviceDate": "2026-06-18",
+      "description": "FUEL LEVY CHARGE @ 32.16%",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 63.36,
+      "itemCode": "1EC122320"
+    },
+    {
+      "serviceDate": "2026-06-18",
+      "description": "VAPES (PRE CONSUMER) - VAPE WITH EMBEDDED BATTERY (NEW)",
+      "quantity": 132,
+      "uom": "KG",
+      "weightKg": 132,
+      "amountExGst": 765.6,
+      "itemCode": "1EC180320"
+    },
+    {
+      "serviceDate": "2026-06-18",
+      "description": "E-WASTE (LAPTOPS/ TABLETS) (PER KG)",
+      "quantity": 612,
+      "uom": "KG",
+      "weightKg": 612,
+      "amountExGst": null,
+      "itemCode": "1EC052320"
+    }
+  ]
+}

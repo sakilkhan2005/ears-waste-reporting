@@ -1,0 +1,67 @@
+{
+  "file": "Riverbend_Waste_Invoice_670004.pdf",
+  "vendorName": "Riverbend Waste",
+  "vendorAbn": null,
+  "billToName": "CONTOSO HEALTH PTY LTD NORTHWIND",
+  "billToAbn": null,
+  "accountNumber": "430551",
+  "expectedCompany": "AMBIGUOUS",
+  "invoiceNumber": "670004",
+  "invoiceDate": "2026-07-31",
+  "dueDate": null,
+  "poNumber": null,
+  "subtotalExGst": 327.72,
+  "gst": 32.77,
+  "totalIncGst": 360.49,
+  "pageCount": 1,
+  "lines": [
+    {
+      "serviceDate": "2026-07-03",
+      "description": "CLEAR: SIZE 1 BIN-GENERAL WASTE",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 54.62
+    },
+    {
+      "serviceDate": "2026-07-07",
+      "description": "CLEAR: SIZE 1 BIN-GENERAL WASTE",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 54.62
+    },
+    {
+      "serviceDate": "2026-07-10",
+      "description": "CLEAR: SIZE 1 BIN-GENERAL WASTE",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 54.62
+    },
+    {
+      "serviceDate": "2026-07-17",
+      "description": "CLEAR: SIZE 1 BIN-GENERAL WASTE",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 54.62
+    },
+    {
+      "serviceDate": "2026-07-24",
+      "description": "CLEAR: SIZE 1 BIN-GENERAL WASTE",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 54.62
+    },
+    {
+      "serviceDate": "2026-07-31",
+      "description": "CLEAR: SIZE 1 BIN-GENERAL WASTE",
+      "quantity": 1,
+      "uom": "EA",
+      "weightKg": null,
+      "amountExGst": 54.62
+    }
+  ]
+}
